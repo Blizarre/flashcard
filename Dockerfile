@@ -2,7 +2,7 @@ FROM ghcr.io/astral-sh/uv:debian-slim
 
 WORKDIR /app
 
-ADD uv.lock pyproject.toml /app
+ADD .python-version uv.lock pyproject.toml /app
 
 RUN uv sync --locked
 
